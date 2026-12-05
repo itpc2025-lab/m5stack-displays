@@ -1,0 +1,9 @@
+node_modules/
+.pio/
+.env
+secrets.h
+include/secrets.h
+src/secrets.h
+*.log
+*.err
+.DS_Store
