@@ -1,0 +1,17 @@
+[Unit]
+Description=M5Stack CoreS3 Display Server
+After=network.target
+
+[Service]
+Type=simple
+User=YOUR_USERNAME
+WorkingDirectory=/opt/cores3-display
+ExecStart=/usr/bin/node server-core2-method.js
+Restart=always
+RestartSec=5
+EnvironmentFile=-/opt/cores3-display/.env
+StandardOutput=append:/var/log/cores3-display.log
+StandardError=append:/var/log/cores3-display.err
+
+[Install]
+WantedBy=multi-user.target

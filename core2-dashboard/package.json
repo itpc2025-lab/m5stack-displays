@@ -1,0 +1,21 @@
+{
+  "name": "core2-dashboard",
+  "version": "1.0.0",
+  "description": "Image server for an M5Stack Core2 clock and crypto dashboard",
+  "main": "image-server.js",
+  "directories": {
+    "lib": "lib",
+    "test": "test"
+  },
+  "scripts": {
+    "start": "node image-server.js",
+    "start:data": "node data-server.js"
+  },
+  "keywords": ["m5stack", "core2", "dashboard"],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "sharp": "^0.34.5"
+  }
+}
