@@ -1,0 +1,21 @@
+# Dependencies and build
+node_modules/
+.pio/
+.vscode/
+.idea/
+*.pyc
+__pycache__/
+
+# Secrets and local config
+.env
+secrets.h
+include/secrets.h
+src/secrets.h
+portfolio.json
+avatar.jpg
+
+# Logs and OS junk
+*.log
+*.err
+.DS_Store
+Thumbs.db
