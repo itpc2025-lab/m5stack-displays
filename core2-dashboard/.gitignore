@@ -1,0 +1,11 @@
+node_modules/
+.pio/
+.env
+secrets.h
+include/secrets.h
+src/secrets.h
+portfolio.json
+avatar.jpg
+*.log
+*.err
+.DS_Store
